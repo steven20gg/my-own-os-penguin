@@ -1,0 +1,2 @@
+say Willkommen im Taschenrechner v2.0!
+add 15 + 27
